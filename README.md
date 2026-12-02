@@ -164,7 +164,7 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/smitroy4/GST-Sutra">01 &nbsp;·&nbsp; GST Sutra</a></h3>
+      <h3>01 &nbsp;·&nbsp; GST Sutra</a></h3>
       <p>A retrieval-augmented chatbot that answers Indian GST questions from a curated document collection with source-grounded responses.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_AI-1B5E20?style=flat&amp;logo=spring&amp;logoColor=white" alt="Spring AI" />
@@ -176,10 +176,11 @@
       <p>
       <a href="https://gst-sutra.smitroy.com/">Live Application</a> &nbsp;·&nbsp;
       <a href="https://github.com/smitroy4/GST-Sutra">Source Code</a>
+           <p></p>
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/smitroy4/OrbisIn">02 &nbsp;·&nbsp; OrbisIn</a></h3>
+      <h3>02 &nbsp;·&nbsp; OrbisIn</a></h3>
       <p>An event-driven professional networking platform built as Spring Boot microservices, with a connections graph, async notifications, and a JWT-secured gateway.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
@@ -189,12 +190,13 @@
         <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
       </p>
       <p><a href="https://github.com/smitroy4/OrbisIn">Source Code</a></p>
+         <p></p>
     </td>
   </tr>
 
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/smitroy4/StayGrid">03 &nbsp;·&nbsp; StayGrid</a></h3>
+      <h3>03 &nbsp;·&nbsp; StayGrid</a></h3>
       <p>An AI-powered hotel booking backend with dynamic pricing, real-time inventory, Stripe payments, and concurrency-safe reservations.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_Security-2E7D32?style=flat&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security" />
@@ -208,7 +210,7 @@
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/smitroy4/AdminPlusPlus">04 &nbsp;·&nbsp; Admin++</a></h3>
+      <h3>04 &nbsp;·&nbsp; Admin++</a></h3>
       <p>An internal task management portal for SMEs, with authentication, role-based access, task assignment, threaded comments, and workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
@@ -220,12 +222,13 @@
         <a href="https://adminpp.smitroy.com/">Live Application</a> &nbsp;·&nbsp;
         <a href="https://github.com/smitroy4/AdminPlusPlus">Source Code</a>
       </p>
+         <p></p>
     </td>
   </tr>
 
   <tr>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/smitroy4/jwt-spring-boot-starter">05 &nbsp;·&nbsp; JWT Spring Boot Starter</a></h3>
+      <h3>05 &nbsp;·&nbsp; JWT Spring Boot Starter</a></h3>
       <p>A reusable authentication starter that packages JWT services, security filters, and Spring Security auto-configuration.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
@@ -234,9 +237,10 @@
         <img src="https://img.shields.io/badge/Maven-C71A36?style=flat&amp;logo=apachemaven&amp;logoColor=white" alt="Maven" />
       </p>
       <p><a href="https://github.com/smitroy4/jwt-spring-boot-starter">Source Code</a></p>
+         <p></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/smitroy4/CircuitMart">06 &nbsp;·&nbsp; CircuitMart</a></h3>
+      <h3>06 &nbsp;·&nbsp; CircuitMart</a></h3>
       <p>A cloud-native e-commerce system demonstrating service discovery, centralized config, sync and async communication, and fault tolerance.</p>
       <p>
         <img src="https://img.shields.io/badge/Spring_Cloud-8BC34A?style=flat&amp;logo=spring&amp;logoColor=black" alt="Spring Cloud" />
@@ -245,6 +249,7 @@
         <img src="https://img.shields.io/badge/Resilience4j-009688?style=flat&amp;logo=springboot&amp;logoColor=white" alt="Resilience4j" />
       </p>
       <p><a href="https://github.com/smitroy4/CircuitMart">Source Code</a></p>
+         <p></p>
     </td>
   </tr>
 </table>
