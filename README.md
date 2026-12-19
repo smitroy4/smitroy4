@@ -249,11 +249,11 @@
   </a>
 </p>
 
-<h2 align="center">GITHUB ANALYTICS</h2>
+<!-- <h2 align="center">GITHUB ANALYTICS</h2>
 
 <p align="center">
   <em>A snapshot of my GitHub development activity.</em>
-</p>
+</p> -->
 
 <!-- <div align="center">
 
@@ -272,7 +272,7 @@
     </tr>
   </table> -->
 
-  <img width="85%" src="https://streak-stats.demolab.com?user=smitroy4&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakLabel=58A6FF&amp;starting_year=2024" alt="GitHub Contribution Streak" />
+  <!-- <img width="85%" src="https://streak-stats.demolab.com?user=smitroy4&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakLabel=58A6FF&amp;starting_year=2024" alt="GitHub Contribution Streak" /> -->
 
 
 
