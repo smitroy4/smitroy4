@@ -6,9 +6,9 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=240&amp;color=0:0D1117,55:161B22,100:1F6FEB&amp;text=SMIT%20ROY&amp;fontColor=FFFFFF&amp;fontSize=68&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Java%20Backend%20Developer%20%7C%20Microservices%20%7C%20Agentic%20AI&amp;descSize=18&amp;descAlignY=60" width="100%" alt="Smit Roy — Java Backend Developer" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+reliable+backend+systems;Java+%7C+Spring+Boot+%7C+Distributed+Systems;Exploring+RAG%2C+Spring+AI+%26+Cloud-Native+Engineering" alt="Introduction" />
+  <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+reliable+backend+systems;Java+%7C+Spring+Boot+%7C+Distributed+Systems;Exploring+RAG%2C+Spring+AI+%26+Cloud-Native+Engineering" alt="Introduction" /> -->
 
-  <br /><br />
+  <!-- <br /><br /> -->
 
   <a href="https://www.linkedin.com/in/smitroy22/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.smitroy.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-1F6FEB?style=for-the-badge" alt="Portfolio" /></a>
@@ -243,11 +243,11 @@
   </tr>
 </table> -->
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/smitroy4?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-1F6FEB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore all repositories" />
   </a>
-</p>
+</p> -->
 
 <!-- <h2 align="center">GITHUB ANALYTICS</h2>
 
