@@ -287,10 +287,6 @@
   <a href="https://www.youtube.com/channel/UCwI-ecxnEDV81WXyzOu_EFQ/"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
   <a href="https://systemswhispering.smitroy.com/"><img src="https://img.shields.io/badge/Systems_Whispering-Read-30363D?style=for-the-badge" alt="Systems Whispering" /></a>
 
-  <br />
-
-  <em>Thanks for stopping by. Have a great day — and keep building.</em>
-
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=120&amp;color=0:1F6FEB,50:161B22,100:0D1117&amp;section=footer" width="100%" alt="Footer" />
 
 </div>
