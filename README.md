@@ -60,11 +60,7 @@
 
 </div>
 
-<h2 align="center">TECH STACK &amp; TOOLS</h2>
-
-<p align="center">
-  <sub>A focused toolkit for backend engineering, distributed systems, and applied AI.</sub>
-</p>
+<h2 align="center">TECHNOLOGIES &amp; TOOLS</h2>
 
 <table width="100%">
   <tr>
