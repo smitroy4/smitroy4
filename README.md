@@ -20,15 +20,16 @@
 <h2 align="center">ABOUT ME</h2>
 
 <p align="center">
-  I'm a <strong>Backend Developer</strong> focused on designing and building dependable applications with <strong>Java and Spring Boot</strong>.
+  A <strong>Backend Developer</strong> focused on designing and building dependable applications with <strong>Java and Spring Boot</strong>.
   <br />
   I enjoy working on the engineering behind reliable systems: API design, authentication, data modelling, concurrency, messaging, and service-to-service communication.
+     Building expertise around the BFSI and Healthcare domains.
 </p>
 
 <p align="center">
-  I've contributed to <strong>6+ client projects</strong> across healthcare, manufacturing, retail, and billing.
+  With around 3 years of experience, I've contributed to <strong>6+ production systems</strong> across multiple Enterprise domains.
   <br />
-  Outside work, I build backend-heavy projects, explore applied AI with Spring AI, and write about the engineering concepts I'm learning.
+  Outside work, I love building backend-heavy projects, exploring agentic AI systems, and writing about the engineering concepts I'm learning.
 </p>
 
 <div align="center">
